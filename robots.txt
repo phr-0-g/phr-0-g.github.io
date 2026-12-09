@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://phr0g.github.io/sitemap.xml
