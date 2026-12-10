@@ -19,13 +19,11 @@ profile:
   - image: profile/dragonfly.jpg
     caption: "Dragonfly. Boston University."
   - image: profile/banff_cascade_of_time_garden.jpg
-    caption: "Fuchsia. Cascade of Time Gardens, Banff."
+    caption: "Fuchsia. Cascade of Time Garden, Banff."
   - image: profile/goose_in_fountain.jpg
-    caption: "Goose. In his natural habitat. UBC fountain."
-  - image: profile/capybara_bags.jpg
-    caption: "Capybara bags. Steveston, Richmond."
+    caption: "Goose in his natural habitat."
   - image: profile/marmotte.jpg
-    caption: "Une marmotte d'UQAC. Chicoutimi."
+    caption: "Marmotte de l'UQAC."
     
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
