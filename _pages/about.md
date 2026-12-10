@@ -13,13 +13,13 @@ profile:
   
   # slides: 
   # - image: /assets/img/profile/stellers_jay.jpg
-    caption: "Steller's jay. Eagle Bluff's Trail."
+  #  caption: "Steller's jay. Eagle Bluff's Trail."
   # - image: /assets/img/profile/heegner.png
-    caption: "Adobe photoshopped Kurt Heegner doing the 6-7 motion. (For context, Heegner is best known for the Heegner numbers: the nine positive integers d for which the ring of integers of Q(sqrt(-d)) has unique prime factorization (UPF). These are 1, 2, 3, 7, 11, 19, 43, 67, 163.)"
+  #  caption: "Adobe photoshopped Kurt Heegner doing the 6-7 motion. (For context, Heegner is best known for the Heegner numbers: the nine positive integers d for which the ring of integers of Q(sqrt(-d)) has unique prime factorization (UPF). These are 1, 2, 3, 7, 11, 19, 43, 67, 163.)"
   # - image: /assets/img/profile/dragonfly.jpg
-    caption: "Dragonfly. Boston University."
+  #  caption: "Dragonfly. Boston University."
   # - image: /assets/img/profile/banff_cascade_of_time_garden.jpg
-    caption: "Fuchsia. Cascade of Time Gardens, Banff."
+  #  caption: "Fuchsia. Cascade of Time Gardens, Banff."
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
