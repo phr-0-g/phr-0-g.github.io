@@ -26,7 +26,7 @@ profile:
     caption: "Capybara bags. Steveston, Richmond."
   - image: profile/marmotte.jpg
     caption: "Une marmotte d'UQAC. Chicoutimi."
-  - image: profile/norvan_falls_trail (2).jpg
+  - image: profile/norvan_falls_trail.jpg
     caption: "Norvan Falls Trail."
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
