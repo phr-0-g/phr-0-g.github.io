@@ -1,4 +1,3 @@
-
 ---
 layout: default
 ---
@@ -15,12 +14,19 @@ layout: default
     <p class="desc">{{ page.subtitle }}</p>
   </header>
 
+  
   <article>
     {% if page.profile %}
       <div class="profile float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}">
-
+  
+        {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.3}}px, (min-width: 576px)
+        30vw, 95vw{% endcapture %}
+  
         {% if page.profile.slides and page.profile.slides.size > 0 %}
-          {% include profile_carousel.liquid slides=page.profile.slides %}
+          {% include profile_carousel.liquid
+            slides=page.profile.slides
+            sizes=sizes
+          %}
         {% elsif page.profile.image %}
           {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
           {% if page.profile.image_circular %}
@@ -28,19 +34,25 @@ layout: default
           {% else %}
             {% assign profile_image_class = 'img-fluid z-depth-1 rounded' %}
           {% endif %}
-          {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.3}}px, (min-width: 576px)
-      30vw, 95vw"{% endcapture %}
           {%
-            include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=page.profile.image
+            include figure.liquid
+            loading="eager"
+            path=profile_image_path
+            class=profile_image_class
+            sizes=sizes
+            alt=page.profile.image
             cache_bust=true
           %}
         {% endif %}
-
+  
         {% if page.profile.more_info %}
           <div class="more-info">{{ page.profile.more_info }}</div>
         {% endif %}
       </div>
     {% endif %}
+  
+    <div class="clearfix">{{ content }}</div>
+
 
     <div class="clearfix">{{ content }}</div>
 
