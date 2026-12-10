@@ -5,20 +5,23 @@
   <div class="profile-carousel__viewport">
     <div class="profile-carousel__track" data-carousel-track>
       {% for slide in slides %}
-        <div
-          class="profile-carousel__slide"
-          data-carousel-slide
-          aria-hidden="{% if forloop.first %}false{% else %}true{% endif %}"
-        >
-          <img
-            src="{{ slide.image | relative_url }}"
-            alt="{{ slide.alt | default: slide.caption | default: 'Profile photograph' | escape }}"
-            {% if forloop.first %}
-              fetchpriority="high"
-            {% else %}
-              loading="lazy"
-            {% endif %}
-          >
+        {% assign slide_path = slide.image | prepend: 'assets/img/' %}
+
+        <div class="profile-carousel__slide" data-carousel-slide>
+          {% if forloop.first %}
+            {% assign loading = "eager" %}
+          {% else %}
+            {% assign loading = "lazy" %}
+          {% endif %}
+
+          {% include figure.liquid
+            path=slide_path
+            class="img-fluid z-depth-1 rounded profile-carousel__figure"
+            sizes=include.sizes
+            alt=slide.alt
+            loading=loading
+            cache_bust=true
+          %}
 
           {% if slide.caption %}
             <div class="profile-carousel__caption">
@@ -63,8 +66,20 @@
   .profile-carousel__slide {
     position: relative;
     flex: 0 0 100%;
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 1 / 1;
     overflow: hidden;
+  }
+
+  .profile-carousel__slide figure {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+  }
+
+  .profile-carousel__slide picture {
+    display: block;
+    width: 100%;
+    height: 100%;
   }
 
   .profile-carousel__slide img {
@@ -79,6 +94,7 @@
     right: 0;
     bottom: 0;
     left: 0;
+    z-index: 2;
     padding: 2rem 0.75rem 0.75rem;
     color: white;
     font-size: 0.85rem;
@@ -103,7 +119,6 @@
     background: var(--global-text-color);
     opacity: 0.3;
     cursor: pointer;
-    transition: opacity 200ms ease, transform 200ms ease;
   }
 
   .profile-carousel__dot[aria-current="true"] {
@@ -112,8 +127,7 @@
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .profile-carousel__track,
-    .profile-carousel__dot {
+    .profile-carousel__track {
       transition: none;
     }
   }
@@ -125,10 +139,7 @@
     const slides = Array.from(carousel.querySelectorAll("[data-carousel-slide]"));
     const dots = Array.from(carousel.querySelectorAll("[data-carousel-dot]"));
 
-    let currentIndex = 0;
-
     function showSlide(index) {
-      currentIndex = index;
       track.style.transform = `translateX(-${index * 100}%)`;
 
       slides.forEach((slide, i) => {
@@ -144,6 +155,6 @@
       dot.addEventListener("click", () => showSlide(index));
     });
 
-    showSlide(currentIndex);
+    showSlide(0);
   });
 </script>
