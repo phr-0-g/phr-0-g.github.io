@@ -6,10 +6,10 @@ subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: prof_pic
   # image: profile/stellers_jay.jpg
   image_circular: false # crops the image to make it circular
-  more_info: 
+  more_info: >
   
   # slides: 
   # - image: /assets/img/profile/stellers_jay.jpg
