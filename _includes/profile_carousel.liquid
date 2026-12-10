@@ -53,19 +53,26 @@
     {% endif %}
   </div>
 
-  {% if slides.size > 1 %}
-    <div class="profile-carousel__dots" aria-label="Choose a photograph">
-      {% for slide in slides %}
-        <button
-          type="button"
-          class="profile-carousel__dot"
-          data-carousel-dot
-          aria-label="Show photograph {{ forloop.index }}"
-          aria-current="{% if forloop.first %}true{% else %}false{% endif %}"
-        ></button>
-      {% endfor %}
-    </div>
-  {% endif %}
+    <button
+      type="button"
+      class="profile-carousel__arrow profile-carousel__arrow--prev"
+      data-carousel-prev
+      aria-label="Previous photograph"
+    >
+      &#10094;
+    </button>
+
+    <button
+      type="button"
+      class="profile-carousel__arrow profile-carousel__arrow--next"
+      data-carousel-next
+      aria-label="Next photograph"
+    >
+      &#10095;
+    </button>
+  </div>
+
+  <div class="profile-carousel__dots" aria-label="Choose a photograph">
 </div>
 
 <style>
