@@ -20,7 +20,7 @@ profile:
     caption: "Dragonfly. Boston University."
   - image: profile/banff_cascade_of_time_garden.jpg
     caption: "Fuchsia. Cascade of Time Gardens, Banff."
-  - image: profile/goose_in_fountain.png
+  - image: profile/goose_in_fountain.jpg
     caption: "Goose. In his natural habitat. UBC fountain."
   - image: profile/capybara_bags.jpg
     caption: "Capybara bags. Steveston, Richmond."
