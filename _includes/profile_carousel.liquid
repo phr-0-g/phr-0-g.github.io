@@ -31,19 +31,41 @@
         </div>
       {% endfor %}
     </div>
-  </div>
 
-  <div class="profile-carousel__dots" aria-label="Choose a photograph">
-    {% for slide in slides %}
+    {% if slides.size > 1 %}
       <button
         type="button"
-        class="profile-carousel__dot"
-        data-carousel-dot
-        aria-label="Show photograph {{ forloop.index }}"
-        aria-current="{% if forloop.first %}true{% else %}false{% endif %}"
-      ></button>
-    {% endfor %}
+        class="profile-carousel__arrow profile-carousel__arrow--prev"
+        data-carousel-prev
+        aria-label="Previous photograph"
+      >
+        &#10094;
+      </button>
+
+      <button
+        type="button"
+        class="profile-carousel__arrow profile-carousel__arrow--next"
+        data-carousel-next
+        aria-label="Next photograph"
+      >
+        &#10095;
+      </button>
+    {% endif %}
   </div>
+
+  {% if slides.size > 1 %}
+    <div class="profile-carousel__dots" aria-label="Choose a photograph">
+      {% for slide in slides %}
+        <button
+          type="button"
+          class="profile-carousel__dot"
+          data-carousel-dot
+          aria-label="Show photograph {{ forloop.index }}"
+          aria-current="{% if forloop.first %}true{% else %}false{% endif %}"
+        ></button>
+      {% endfor %}
+    </div>
+  {% endif %}
 </div>
 
 <style>
@@ -53,6 +75,7 @@
   }
 
   .profile-carousel__viewport {
+    position: relative;
     width: 100%;
     overflow: hidden;
     border-radius: 0.35rem;
@@ -102,6 +125,38 @@
     background: linear-gradient(transparent, rgba(0, 0, 0, 0.75));
   }
 
+  .profile-carousel__arrow {
+    position: absolute;
+    top: 50%;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.2rem;
+    height: 2.2rem;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    color: white;
+    background: rgba(0, 0, 0, 0.45);
+    font-size: 1rem;
+    cursor: pointer;
+    transform: translateY(-50%);
+    transition: background 180ms ease, opacity 180ms ease;
+  }
+
+  .profile-carousel__arrow:hover {
+    background: rgba(0, 0, 0, 0.75);
+  }
+
+  .profile-carousel__arrow--prev {
+    left: 0.6rem;
+  }
+
+  .profile-carousel__arrow--next {
+    right: 0.6rem;
+  }
+
   .profile-carousel__dots {
     display: flex;
     justify-content: center;
@@ -126,6 +181,12 @@
     transform: scale(1.2);
   }
 
+  .profile-carousel__arrow:focus-visible,
+  .profile-carousel__dot:focus-visible {
+    outline: 2px solid var(--global-theme-color);
+    outline-offset: 3px;
+  }
+
   @media (prefers-reduced-motion: reduce) {
     .profile-carousel__track {
       transition: none;
@@ -138,22 +199,36 @@
     const track = carousel.querySelector("[data-carousel-track]");
     const slides = Array.from(carousel.querySelectorAll("[data-carousel-slide]"));
     const dots = Array.from(carousel.querySelectorAll("[data-carousel-dot]"));
+    const prev = carousel.querySelector("[data-carousel-prev]");
+    const next = carousel.querySelector("[data-carousel-next]");
+
+    let currentIndex = 0;
 
     function showSlide(index) {
-      track.style.transform = `translateX(-${index * 100}%)`;
+      currentIndex = (index + slides.length) % slides.length;
+
+      track.style.transform = `translateX(-${currentIndex * 100}%)`;
 
       slides.forEach((slide, i) => {
-        slide.setAttribute("aria-hidden", String(i !== index));
+        slide.setAttribute("aria-hidden", String(i !== currentIndex));
       });
 
       dots.forEach((dot, i) => {
-        dot.setAttribute("aria-current", String(i === index));
+        dot.setAttribute("aria-current", String(i === currentIndex));
       });
     }
 
     dots.forEach((dot, index) => {
       dot.addEventListener("click", () => showSlide(index));
     });
+
+    if (prev) {
+      prev.addEventListener("click", () => showSlide(currentIndex - 1));
+    }
+
+    if (next) {
+      next.addEventListener("click", () => showSlide(currentIndex + 1));
+    }
 
     showSlide(0);
   });
