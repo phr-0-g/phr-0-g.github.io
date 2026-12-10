@@ -6,7 +6,7 @@ subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
 
 profile:
   align: right
-  image: profile/steller's_jay
+  image: profile/stellers_jay
   image_circular: false # crops the image to make it circular
   more_info: 
   
