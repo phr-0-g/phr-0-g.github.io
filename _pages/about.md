@@ -10,8 +10,9 @@ profile:
   # image: profile/stellers_jay.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-  
-  # slides: 
+
+
+  # slides:
   # - image: /assets/img/profile/stellers_jay.jpg
   #  caption: "Steller's jay. Eagle Bluff's Trail."
   # - image: /assets/img/profile/heegner.png
