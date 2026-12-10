@@ -1,0 +1,149 @@
+
+{% assign slides = include.slides %}
+
+<div class="profile-carousel" data-profile-carousel>
+  <div class="profile-carousel__viewport">
+    <div class="profile-carousel__track" data-carousel-track>
+      {% for slide in slides %}
+        <div
+          class="profile-carousel__slide"
+          data-carousel-slide
+          aria-hidden="{% if forloop.first %}false{% else %}true{% endif %}"
+        >
+          <img
+            src="{{ slide.image | relative_url }}"
+            alt="{{ slide.alt | default: slide.caption | default: 'Profile photograph' | escape }}"
+            {% if forloop.first %}
+              fetchpriority="high"
+            {% else %}
+              loading="lazy"
+            {% endif %}
+          >
+
+          {% if slide.caption %}
+            <div class="profile-carousel__caption">
+              {{ slide.caption }}
+            </div>
+          {% endif %}
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+
+  <div class="profile-carousel__dots" aria-label="Choose a photograph">
+    {% for slide in slides %}
+      <button
+        type="button"
+        class="profile-carousel__dot"
+        data-carousel-dot
+        aria-label="Show photograph {{ forloop.index }}"
+        aria-current="{% if forloop.first %}true{% else %}false{% endif %}"
+      ></button>
+    {% endfor %}
+  </div>
+</div>
+
+<style>
+  .profile-carousel {
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+
+  .profile-carousel__viewport {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 0.35rem;
+  }
+
+  .profile-carousel__track {
+    display: flex;
+    transition: transform 450ms ease;
+  }
+
+  .profile-carousel__slide {
+    position: relative;
+    flex: 0 0 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+  }
+
+  .profile-carousel__slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .profile-carousel__caption {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    padding: 2rem 0.75rem 0.75rem;
+    color: white;
+    font-size: 0.85rem;
+    line-height: 1.35;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.75));
+  }
+
+  .profile-carousel__dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.55rem;
+    padding-top: 0.8rem;
+  }
+
+  .profile-carousel__dot {
+    width: 9px;
+    height: 9px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: var(--global-text-color);
+    opacity: 0.3;
+    cursor: pointer;
+    transition: opacity 200ms ease, transform 200ms ease;
+  }
+
+  .profile-carousel__dot[aria-current="true"] {
+    opacity: 0.9;
+    transform: scale(1.2);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .profile-carousel__track,
+    .profile-carousel__dot {
+      transition: none;
+    }
+  }
+</style>
+
+<script>
+  document.querySelectorAll("[data-profile-carousel]").forEach((carousel) => {
+    const track = carousel.querySelector("[data-carousel-track]");
+    const slides = Array.from(carousel.querySelectorAll("[data-carousel-slide]"));
+    const dots = Array.from(carousel.querySelectorAll("[data-carousel-dot]"));
+
+    let currentIndex = 0;
+
+    function showSlide(index) {
+      currentIndex = index;
+      track.style.transform = `translateX(-${index * 100}%)`;
+
+      slides.forEach((slide, i) => {
+        slide.setAttribute("aria-hidden", String(i !== index));
+      });
+
+      dots.forEach((dot, i) => {
+        dot.setAttribute("aria-current", String(i === index));
+      });
+    }
+
+    dots.forEach((dot, index) => {
+      dot.addEventListener("click", () => showSlide(index));
+    });
+
+    showSlide(currentIndex);
+  });
+</script>
