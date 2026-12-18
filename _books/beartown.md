@@ -2,9 +2,11 @@
 layout: book-review
 title: Beartown
 author: Fredrik Backman
-olid: OL19398420W
+isbn: 9781501160776
 categories: contemporary-fiction literary-fiction drama beartown-series
 released: 2016
 stars: 5
+series: Beartown
+series_order: 1
 status: Finished
 ---
