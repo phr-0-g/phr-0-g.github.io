@@ -2,7 +2,11 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: >
+  <a href="https://www.iam.ubc.ca/">Institute of Applied Mathematics</a>,
+  <a href="https://www.math.ubc.ca/">Department of Mathematics</a>,
+  University of British Columbia.
+  <a href="mailto:cwu88@ubc.ca">Email</a>.
 
 profile:
   align: right
@@ -39,8 +43,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a third-year Mathematics and Computer Science undergraduate at the University of British Columbia, affiliated with the Institute of Applied Mathematics.
+I am a third-year Math/CS undergraduate at the University of British Columbia.
 
 I am interested in algebraic statistics, causal inference, algebraic geometry, and most subjects that admit the adjective "algebraic."
 
-When not pursuing mathematics, I am usually trying to acquire another hobby. Current endeavours include crochet, gymming, and climbing.
+When not pursuing mathematics, I am usually trying to acquire another hobby. Current endeavours include crochet, juggling, gymming, and climbing.
