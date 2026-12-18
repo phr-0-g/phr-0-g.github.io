@@ -3,7 +3,7 @@ layout: book-review
 title: Beartown
 author: Fredrik Backman
 isbn: 9781501160776
-categories: contemporary-fiction literary-fiction drama beartown-series
+categories: contemporary-fiction literary-fiction drama
 released: 2016
 stars: 5
 series: Beartown
