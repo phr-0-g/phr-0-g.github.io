@@ -4,7 +4,7 @@ title: Anxious People
 author: Fredrik Backman
 olid: OL30625468M
 isbn: 9781501160837
-categories: contemporary-fiction comedy
+categories: contemporary-fiction literary-fiction comedy
 released: 2019
 stars: 5
 status: Finished
