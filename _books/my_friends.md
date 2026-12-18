@@ -1,6 +1,6 @@
 ---
 layout: book-review
-title: Friends
+title: My Friends
 author: Fredrik Backman
 isbn: 9781982121655
 categories: contemporary-fiction literary-fiction comedy
