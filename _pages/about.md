@@ -2,11 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: >
-  <a href="https://www.math.ubc.ca/">Department of Mathematics</a><br>
-  <a href="https://www.iam.ubc.ca/">Institute of Applied Mathematics (IAM)</a><br>
-  University of British Columbia<br>
-  <a href="mailto:cwu88@ubc.ca">cwu88@ubc.ca</a>
+# subtitle: ""
 
 profile:
   align: right
@@ -42,6 +38,14 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
+
+<p>
+  University of British Columbia<br>
+  <a href="https://www.math.ubc.ca/">Department of Mathematics</a> ·
+  <a href="https://www.iam.ubc.ca/">Institute of Applied Mathematics (IAM)</a>
+  <br>
+  <a href="mailto:cwu88@ubc.ca">cwu88@ubc.ca</a>
+</p>
 
 I am a 3rd-year Math/CS undergrad at UBC, interested in algebraic statistics, causal inference, algebraic geometry, and most subjects that admit the adjective "algebraic."
 
