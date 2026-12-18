@@ -47,6 +47,8 @@ latest_posts:
   <a href="mailto:cwu88@ubc.ca">cwu88@ubc.ca</a>
 </p>
 
-I am a 3rd-year Math/CS undergrad at UBC, interested in algebraic statistics, causal inference, algebraic geometry, and most subjects that admit the adjective "algebraic."
+I am a 3rd-year Mathematics and Computer Science undergraduate at the University of British Columbia, interested in algebraic statistics, causal inference, algebraic geometry, and most subjects that admit the adjective "algebraic."
 
 My current non-math endeavors include crochet, juggling, gymming, and climbing. 
+
+You can reach me at the email above. I am always happy to hear from people with shared interests.
