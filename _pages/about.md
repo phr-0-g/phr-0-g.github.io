@@ -3,10 +3,10 @@ layout: about
 title: about
 permalink: /
 subtitle: >
-  <a href="https://www.math.ubc.ca/">Department of Mathematics</a>,
-  <a href="https://www.iam.ubc.ca/">Institute of Applied Mathematics</a>,
-  University of British Columbia.
-  <a href="mailto:cwu88@ubc.ca">Email</a>.
+  <a href="https://www.math.ubc.ca/">Department of Mathematics</a><br>
+  <a href="https://www.iam.ubc.ca/">Institute of Applied Mathematics (IAM)</a><br>
+  University of British Columbia<br>
+  <a href="mailto:cwu88@ubc.ca">cwu88@ubc.ca</a>
 
 profile:
   align: right
