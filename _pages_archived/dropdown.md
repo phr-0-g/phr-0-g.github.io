@@ -1,13 +1,13 @@
 ---
 layout: page
-title: submenus
+title: misc
 nav: true
-nav_order: 8
+nav_order: 5
 dropdown: false
 children:
   - title: bookshelf
     permalink: /books/
   - title: divider
-  - title: blog
-    permalink: /blog/
+  - title: gallery
+    permalink: /gallery/
 ---
