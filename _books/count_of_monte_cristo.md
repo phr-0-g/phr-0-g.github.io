@@ -8,7 +8,4 @@ isbn: 9780593081501
 released: 1844-1846
 status: Finished
 ---
-
-Pros: Sweet, sweet revenge.
-
-Cons: Approximately 34 pages on the Paris sewer system.
+Sweet, sweet revenge.
