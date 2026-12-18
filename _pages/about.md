@@ -43,8 +43,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a third-year Math/CS undergraduate at the University of British Columbia.
+I am a 3rd-year Math/CS undergraduate at UBC.
 
-I am interested in algebraic statistics, causal inference, algebraic geometry, and most subjects that admit the adjective "algebraic."
+I am interested in algebraic statistics, causal inference, algebraic geometry, and most subjects that kindly admit the adjective "algebraic."
 
-When not pursuing mathematics, I am usually trying to acquire another hobby. Current endeavours include crochet, juggling, gymming, and climbing.
+My current endeavors include crochet, juggling, gymming, and climbing.
