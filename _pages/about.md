@@ -14,16 +14,18 @@ profile:
   slides:
   - image: profile/stellers_jay.jpg
     caption: "Steller's jay. Eagle Bluff's Trail."
-  - image: profile/heegner.png
-    caption: "Adobe photoshopped Kurt Heegner doing the 67 motion."
   - image: profile/dragonfly.jpg
     caption: "Dragonfly. Boston University."
+  ```
   - image: profile/banff_cascade_of_time_garden.jpg
     caption: "Fuchsia. Cascade of Time Garden, Banff."
   - image: profile/goose_in_fountain.jpg
     caption: "Goose in his natural habitat."
+  ```
   - image: profile/marmotte.jpg
     caption: "Marmotte de l'UQAC."
+  - image: profile/heegner.png
+    caption: "Adobe photoshopped Kurt Heegner doing the 67 motion."
     
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
