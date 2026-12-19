@@ -3,6 +3,8 @@ layout: book-review
 title: Crime and Punishment
 author: Fyodor Dostoevsky
 categories: russian-literature psychological-fiction classics
+isbn: 978-0486454115
+released: 1867
 stars: 4
 status: Finished
 ---
