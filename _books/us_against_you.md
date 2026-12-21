@@ -2,6 +2,7 @@
 layout: book-review
 title: Us Against You
 author: Fredrik Backman
+author_sort: Backman, Fredrik
 isbn: 1501160796
 categories: contemporary-fiction literary-fiction drama
 released: 2017
