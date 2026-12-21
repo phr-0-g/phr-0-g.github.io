@@ -30,45 +30,42 @@ layout: page
     {% endcase %}
 
     <h2>{{ heading }}</h2>
-    <ul class="book-grid">
+    <ul>
       {% for item in books %}
-        <li>
-          <figure class="cover">
-            <a class="cover-link" href="{{ item.url | relative_url }}">
-              {% if item.cover %}
-                <img alt="{{ item.title }} cover"
-                     src="{{ item.cover | prepend: page.covers | relative_url }}"
-                     style="height:200px">
-              {% elsif item.olid %}
-                <img alt="{{ item.title }} cover"
-                     src="https://covers.openlibrary.org/b/olid/{{ item.olid }}-L.jpg?default=false"
-                     style="height:200px">
-              {% elsif item.isbn %}
-                <img alt="{{ item.title }} cover"
-                     src="https://covers.openlibrary.org/b/isbn/{{ item.isbn }}-L.jpg?default=false"
-                     style="height:200px">
-              {% endif %}
-            </a>
-
-            {% if item.stars != nil %}
-              {% assign rating = item.stars | plus: 0 %}
-              {% assign full_stars = rating | floor %}
-              {% assign remainder = rating | minus: full_stars %}
-              {% assign empty_stars = 5 | minus: full_stars %}
-
-              <figcaption class="book-rating"
-                          aria-label="{{ rating }} out of 5 stars">
-                {% for i in (1..full_stars) %}★{% endfor %}
-                {% if remainder >= 0.5 %}
-                  ½
-                  {% assign empty_stars = empty_stars | minus: 1 %}
-                {% endif %}
-                {% for i in (1..empty_stars) %}☆
-                {% endfor %}
-              </figcaption>
+        <figure class="cover">
+          <a class="cover-link" href="{{ item.url | relative_url }}">
+            {% if item.cover %}
+              <img alt="{{ item.title }} cover"
+                   src="{{ item.cover | prepend: page.covers | relative_url }}"
+                   style="height:200px">
+            {% elsif item.olid %}
+              <img alt="{{ item.title }} cover"
+                   src="https://covers.openlibrary.org/b/olid/{{ item.olid }}-L.jpg?default=false"
+                   style="height:200px">
+            {% elsif item.isbn %}
+              <img alt="{{ item.title }} cover"
+                   src="https://covers.openlibrary.org/b/isbn/{{ item.isbn }}-L.jpg?default=false"
+                   style="height:200px">
             {% endif %}
-          </figure>
-        </li>
+          </a>
+
+          {% if item.stars != nil %}
+            {% assign rating = item.stars | plus: 0 %}
+            {% assign full_stars = rating | floor %}
+            {% assign remainder = rating | minus: full_stars %}
+            {% assign empty_stars = 5 | minus: full_stars %}
+
+            <figcaption class="book-rating"
+                        aria-label="{{ rating }} out of 5 stars">
+              {% for i in (1..full_stars) %}★{% endfor %}
+              {% if remainder >= 0.5 %}
+                ½
+                {% assign empty_stars = empty_stars | minus: 1 %}
+              {% endif %}
+              {% for i in (1..empty_stars) %}☆{% endfor %}
+            </figcaption>
+          {% endif %}
+        </figure>
       {% endfor %}
     </ul>
   {% endif %}
