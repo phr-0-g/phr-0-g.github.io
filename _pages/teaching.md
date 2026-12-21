@@ -15,7 +15,7 @@ calendar: true
 **Teaching Assistant**, University of British Columbia
 
 - **CPSC 121: Models of Computation** · 2025–2026
-- **MATH 100: Differential Calculus with Applications to Physical Sciences and Engineering**
+- **MATH 100: Differential Calculus with Applications** · 2025
 
 **Counselor**, PROMYS — Program in Mathematics for Young Scientists
 
