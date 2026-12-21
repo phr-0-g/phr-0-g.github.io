@@ -8,6 +8,8 @@ nav_order: 3
 calendar: true
 ---
 
+---
+
 ## Teaching experience
 
 **Teaching Assistant**, University of British Columbia
