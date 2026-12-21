@@ -2,6 +2,7 @@
 layout: book-review
 title: The Great Gatsby
 author: F. Scott Fitzgerald
+author_sort: Fitzgerald, F. Scott
 isbn: 9780743273565
 categories: literary-fiction classics
 released: 1925
