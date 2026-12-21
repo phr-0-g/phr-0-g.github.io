@@ -2,6 +2,7 @@
 layout: book-review
 title: Antigone
 author: Sophocles
+author_sort: Sophocles,
 categories: drama classics greek-tragedy
 isbn: 978-2710381419
 released: 441 BCE
