@@ -4,7 +4,7 @@ title: Murder on the Orient Express
 author: Agatha Christie
 author_sort: Christie, Agatha
 categories: mystery crime classics
-isbn: 978-0359199259
+olid: OL471576W
 released: 1934
 stars: 4
 status: Finished
