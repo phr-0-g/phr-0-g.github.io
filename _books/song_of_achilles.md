@@ -8,4 +8,4 @@ released: 2011
 stars: 5
 status: Finished
 ---
-[Lemoncholy's Character Design Process ft. The Song of Achilles Characters](https://youtu.be/L7Ic9xi1xIg?si=gTRRtHc2FHTH8NF8)
+[Character Design Process ft. The Song of Achilles Characters](https://youtu.be/L7Ic9xi1xIg?si=gTRRtHc2FHTH8NF8) by lemoncholy.
