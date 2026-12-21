@@ -5,7 +5,7 @@ layout: page
 {{ content }}
 
 {% assign collection = site[page.collection] %}
-{% assign statuses = "Finished,Queued,Reading,Paused,Reread,Interested,Abandoned" | split: "," %}
+{% assign statuses = "Finished,Reading,Paused,Queued,Reread,Interested,Abandoned" | split: "," %}
 
 {% for status in statuses %}
   {% assign books = collection | where: "status", status | sort: "author_sort" %}
@@ -14,12 +14,12 @@ layout: page
     {% case status %}
       {% when "Finished" %}
         {% assign heading = "Finished" %}
-      {% when "Queued" %}
-        {% assign heading = "Want to read" %}
       {% when "Reading" %}
         {% assign heading = "Currently reading" %}
       {% when "Paused" %}
         {% assign heading = "Paused" %}
+      {% when "Queued" %}
+        {% assign heading = "Want to read" %}
       {% when "Reread" %}
         {% assign heading = "Rereading" %}
       {% when "Interested" %}
