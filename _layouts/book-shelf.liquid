@@ -14,11 +14,11 @@ layout: page
     {% case status %}
       {% when "Finished" %}
         {% assign heading = "Finished" %}
-      {% when "Reading" %}
-        {% assign heading = "Want to read" %}
-      {% when "Paused" %}
-        {% assign heading = "Currently reading" %}
       {% when "Queued" %}
+        {% assign heading = "Want to read" %}
+      {% when "Reading" %}
+        {% assign heading = "Currently reading" %}
+      {% when "Paused" %}
         {% assign heading = "Paused" %}
       {% when "Reread" %}
         {% assign heading = "Rereading" %}
