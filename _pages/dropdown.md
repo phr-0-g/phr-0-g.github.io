@@ -8,6 +8,6 @@ children:
   - title: bookshelf
     permalink: /books/
   - title: divider
-  - title: gallery
-    permalink: /gallery/
+  # - title: gallery
+  #  permalink: /gallery/
 ---
