@@ -1,4 +1,3 @@
-
 ---
 layout: page
 ---
@@ -30,9 +29,10 @@ layout: page
     {% endcase %}
 
     <h2>{{ heading }}</h2>
-    <ul>
+    <ul class="book-grid">
       {% for item in books %}
-        <figure class="cover">
+        <li>
+          <figure class="cover">
           <a class="cover-link" href="{{ item.url | relative_url }}">
             {% if item.cover %}
               <img alt="{{ item.title }} cover"
@@ -65,8 +65,62 @@ layout: page
               {% for i in (1..empty_stars) %}☆{% endfor %}
             </figcaption>
           {% endif %}
-        </figure>
+          </figure>
+        </li>
       {% endfor %}
     </ul>
   {% endif %}
 {% endfor %}
+
+<style>
+  .book-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 2rem 1rem;
+    list-style: none;
+    padding: 0;
+    margin: 1.5rem 0 3rem 0;
+  }
+
+  .book-grid li {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+  }
+
+  .book-grid figure.cover {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    float: none;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  .book-grid .cover img {
+    display: block;
+    height: 200px;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+  }
+
+  .book-grid figcaption {
+    text-align: center;
+    margin-top: 0.3rem;
+    font-size: 0.9rem;
+  }
+
+  @media screen and (max-width: 600px) {
+    .book-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  @media screen and (max-width: 400px) {
+    .book-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+</style>
