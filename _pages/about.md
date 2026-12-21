@@ -51,4 +51,4 @@ I am a 3rd-year Mathematics and Computer Science undergraduate at the University
 
 My current non-math endeavors include crochet, juggling, gymming, and climbing. 
 
-You can reach me at the email above. I am always happy to hear from people with shared interests.
+# You can reach me at the email above. I am always happy to hear from people with shared interests.
