@@ -47,13 +47,13 @@
 
           <!-- About -->
           <li class="nav-item {% if page.permalink == '/' %}active{% endif %}">
-            {% if p.title == 'cv' %}
+            {% if p.title == 'CV' %}
               <a
                 class="nav-link"
                 href="{{ '/assets/pdf/Carol_Wu_CV.pdf' | relative_url }}"
                 download="Carol_Wu_CV.pdf"
               >
-                CV <i class="fa-solid fa-download"></i>
+                {{- p.title }} <i class="fa-solid fa-arrow-down-to-line"></i>
               </a>
             {% else %}
               <a class="nav-link" href="{{ url | relative_url }}">
