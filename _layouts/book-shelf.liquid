@@ -5,7 +5,7 @@ layout: page
 {{ content }}
 
 {% assign collection = site[page.collection] %}
-{% assign statuses = "Reading,Queued,Paused,Finished,Reread,Interested,Abandoned" | split: "," %}
+{% assign statuses = "Finished,Queued,Reading,Paused,Reread,Interested,Abandoned" | split: "," %}
 
 {% for status in statuses %}
   {% assign books = collection | where: "status", status | sort: "author_sort" %}
