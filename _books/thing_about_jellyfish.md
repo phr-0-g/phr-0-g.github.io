@@ -4,7 +4,7 @@ title: The Thing About Jellyfish
 author: Ali Benjamin
 author_sort: Benjamin, Ali
 categories: young-adult contemporary-fiction
-olid: OL26888520M
+isbn: 9780316380867
 released: 2015
 stars: 3.5
 status: Finished
