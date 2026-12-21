@@ -4,8 +4,8 @@ title: The Shining
 author: Stephen King
 author_sort: King, Stephen
 categories: horror psychological-fiction
-isbn: 978-0-385-12167-5
+olid: OL81633W
 released: 1977
-stars: 3.5
+stars: 3
 status: Finished
 ---
