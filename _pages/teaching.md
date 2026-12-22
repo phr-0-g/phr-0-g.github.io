@@ -13,7 +13,7 @@ calendar: true
 | Institution | Position / Course | Term |
 |:--|:--|:--:|
 | **University of British Columbia** | Teaching Assistant · **CPSC 121** — Models of Computation | 2025–2026 |
-| **University of British Columbia** | Teaching Assistant · **MATH 100** — Differential Calculus with Applications to Physical Sciences and Engineering | |
+| **University of British Columbia** | Teaching Assistant · **MATH 100** — Differential Calculus with Applications to Physical Sciences and Engineering | 2025 |
 | **PROMYS** | Co-Head Counselor | Summer 2026 |
 | **PROMYS** | Junior Counselor | Summer 2024 |
 | **RootMaths** | Mathematics Tutor | |
