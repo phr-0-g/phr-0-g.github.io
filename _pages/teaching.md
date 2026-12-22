@@ -1,14 +1,14 @@
 ---
 layout: page
 permalink: /teaching/
-title: teaching
-description: teaching experiences, alongside presentation notes from various expository talks.
+title:
+description: 
 nav: true
 nav_order: 3
 calendar: true
 ---
 
-## teaching & mentorship
+## teaching
 
 | Institution | Position / Course | Term |
 |:--|:--|:--:|
@@ -22,8 +22,6 @@ calendar: true
 <div style="margin-top: 2.5rem;"></div>
 
 ## expository talks
-
-A collection of mathematical notes and presentations, prepared for seminars, and personal reference.
 
 | Title | Summary | Presented at | Date | Notes |
 |:--|:--|:--|:--:|:--:|
