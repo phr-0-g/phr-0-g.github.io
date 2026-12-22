@@ -8,6 +8,6 @@ categories: young-adult dystopian-fiction
 released: 2013
 series: Divergent
 series_order: 3
-stars: 2
+stars: 1
 status: Finished
 ---
