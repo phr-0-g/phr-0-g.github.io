@@ -16,7 +16,7 @@ calendar: true
 | **University of British Columbia** | Teaching Assistant · **MATH 100** — Differential Calculus with Applications to Physical Sciences and Engineering | 2025 |
 | **PROMYS** | Co-Head Counselor | Summer 2026 |
 | **PROMYS** | Junior Counselor | Summer 2024 |
-| **RootMaths** | Mathematics Tutor | |
+| **RootMaths** | Mathematics Tutor | 2022 |
 
 ---
 
