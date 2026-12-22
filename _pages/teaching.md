@@ -2,36 +2,32 @@
 layout: page
 permalink: /teaching/
 title: teaching
-description: Course materials, schedules, and resources for classes taught.
+description: teaching experiences, alongside presentation notes from various expository talks.
 nav: true
 nav_order: 3
 calendar: true
 ---
 
----
+## Teaching & mentorship
 
-## Teaching experience
-
-**Teaching Assistant**, University of British Columbia
-
-- **CPSC 121: Models of Computation** · 2025–2026
-- **MATH 100: Differential Calculus with Applications** · 2025
-
-**Counselor**, PROMYS — Program in Mathematics for Young Scientists
-
-- **Co-Head Counselor** · Summer 2026
-- **Junior Counselor** · Summer 2024
-
-**Mathematics Tutor**, RootMaths
+| Institution | Position / Course | Term |
+|:--|:--|:--:|
+| **University of British Columbia** | Teaching Assistant · **CPSC 121** — Models of Computation | 2025–2026 |
+| **University of British Columbia** | Teaching Assistant · **MATH 100** — Differential Calculus with Applications to Physical Sciences and Engineering | |
+| **PROMYS** | Co-Head Counselor | Summer 2026 |
+| **PROMYS** | Junior Counselor | Summer 2024 |
+| **RootMaths** | Mathematics Tutor | |
 
 ---
 
-## Expository notes
+## Expository notes & talks
 
-A collection of mathematical notes and presentations, prepared for teaching, seminars, and personal reference.
+A collection of mathematical notes and presentations, prepared for seminars, and personal reference.
 
-**Fisher's Exact Test and Algebraic Statistics**
-
-An introduction to conditional inference in contingency tables, and the connections between Fisher's exact test, statistical independence models, and algebraic statistics.
-
-[Talk notes (PDF)]({{ '/assets/pdf/talks/fisher-exact-test.pdf' | relative_url }})
+| Title | Summary | Presented At | Talk Notes |
+|:--|:--|:--|:--:|
+| **Fisher's Exact Test and Markov Bases** | An introduction to exact conditional tests for sparse contingency tables, showing how conditioning on sufficient statistics removes unknown parameters and how Markov bases from toric ideals make practical the sampling of fibers. |  | [<i class="fa-solid fa-file-pdf fa-lg"></i>]({{ '/assets/pdf/talks/fishers-exact-test.pdf' | relative_url }}) |
+| **The Polynomial Method** | On how to capture discrete, geometric, or combinatorial problems into polynomials, then exploit their degree, zeros, or algebraic structure to prove bounds or impossibility results. Illustrated through the problem of finding many points with few distinct pairwise distances. | PROMYS 2026 | [<i class="fa-solid fa-file-pdf fa-lg"></i>]({{ '/assets/pdf/talks/polynomial-method.pdf' | relative_url }}) |
+| **Introduction to Invariant Theory and Binary Forms** | An introduction to classical invariant theory, exploring polynomial invariants and covariants under linear group actions. | Reading Group on Algorithms in Invariant Theory, UBC | [<i class="fa-solid fa-file-pdf fa-lg"></i>]({{ '/assets/pdf/talks/invarient-theory.pdf' | relative_url }}) |
+| **Twin Primes and Brun's Sieve** |  | USRA Seminar 2025, UBC | [<i class="fa-solid fa-file-pdf fa-lg"></i>]({{ '/assets/pdf/talks/bruns-sieve.pdf' | relative_url }}) |
+| **Behrend's Construction** |  | USRA Seminar 2025, UBC | [<i class="fa-solid fa-file-pdf fa-lg"></i>]({{ '/assets/pdf/talks/behrends-construction.pdf' | relative_url }}) |
