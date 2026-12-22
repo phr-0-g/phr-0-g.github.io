@@ -8,6 +8,6 @@ categories: young-adult dystopian-fiction
 released: 2012
 stars: 2
 series: Divergent
-series_order: 2
+series_order: 1.5
 status: Finished
 ---
