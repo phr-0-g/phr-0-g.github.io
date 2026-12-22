@@ -8,7 +8,7 @@ nav_order: 3
 calendar: true
 ---
 
-## Teaching & mentorship
+## teaching & mentorship
 
 | Institution | Position / Course | Term |
 |:--|:--|:--:|
@@ -20,7 +20,7 @@ calendar: true
 
 ---
 
-## Expository notes & talks
+## expository talks
 
 A collection of mathematical notes and presentations, prepared for seminars, and personal reference.
 
