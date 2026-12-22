@@ -19,6 +19,7 @@ calendar: true
 | **RootMaths** | Mathematics Tutor | 2022 |
 
 ---
+<div style="margin-top: 2.5rem;"></div>
 
 ## expository talks
 
