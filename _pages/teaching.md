@@ -8,7 +8,7 @@ nav_order: 3
 calendar: true
 ---
 
-## teaching experiences
+## teaching
 
 | Institution | Position / Course | Term |
 |:--|:--|:--:|
