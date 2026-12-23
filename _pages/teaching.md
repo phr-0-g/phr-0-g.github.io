@@ -1,14 +1,14 @@
 ---
 layout: page
 permalink: /teaching/
-title:
+title: teaching
 description: 
 nav: true
 nav_order: 3
 calendar: true
 ---
 
-## teaching
+## teaching experiences
 
 | Institution | Position / Course | Term |
 |:--|:--|:--:|
