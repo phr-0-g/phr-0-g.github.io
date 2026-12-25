@@ -11,4 +11,3 @@ series: One of Us is Lying
 series_order: 1
 status: Finished
 ---
-Holy plot-twist, Batman.
