@@ -9,4 +9,3 @@ isbn: 978-0140449266
 released: 1844-1846
 status: Finished
 ---
-Sweet, sweet revenge.
