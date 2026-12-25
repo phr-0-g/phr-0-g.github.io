@@ -8,6 +8,6 @@ categories: young-adult dystopian-fiction
 released: 2011
 series: Divergent
 series_order: 1
-stars: 2.5
+stars: 2
 status: Finished
 ---
