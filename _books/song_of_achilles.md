@@ -9,4 +9,4 @@ released: 2011
 stars: 5
 status: Finished
 ---
-[Character Design Process ft. The Song of Achilles Characters](https://youtu.be/L7Ic9xi1xIg?si=gTRRtHc2FHTH8NF8) by lemoncholy.
+[The Song of Achilles Character Designs](https://youtu.be/L7Ic9xi1xIg?si=gTRRtHc2FHTH8NF8) by [lemoncholy](https://www.youtube.com/@lemoncholy). Check out her other works like [Art, Fashion, & The French Revolution](https://youtu.be/g7_udUy0WzY?si=SnhK_bhkTtBrHFrN)!
