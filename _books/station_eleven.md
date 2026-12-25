@@ -6,6 +6,6 @@ author_sort: Mandel, Emily St. John
 categories: speculative-fiction post-apocalyptic-fiction
 released: 2014
 isbn: 978-0804172448
-stars: 3.5
+stars: 3
 status: Finished
 ---
