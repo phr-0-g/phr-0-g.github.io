@@ -6,6 +6,6 @@ author_sort: Christie, Agatha
 categories: mystery crime classics
 isbn: 978-0062073587
 released: 1936
-stars: 3.5
+stars: 3
 status: Finished
 ---
