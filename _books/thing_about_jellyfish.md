@@ -6,6 +6,6 @@ author_sort: Benjamin, Ali
 categories: young-adult contemporary-fiction
 isbn: 9780316380867
 released: 2015
-stars: 3.5
+stars: 3
 status: Finished
 ---
