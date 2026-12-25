@@ -6,6 +6,6 @@ author_sort: Le Guin, Ursula K.
 categories: science-fiction philosophy utopia modern-classic
 isbn: 978-0062470973
 released: 1973
-stars: 4.5
+stars: 5
 status: Finished
 ---
