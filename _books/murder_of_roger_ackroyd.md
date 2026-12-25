@@ -9,4 +9,4 @@ categories: mystery crime classics
 stars: 5
 status: Finished
 ---
-Holy plot-twist Batman.
+Trust issues is me rn.
