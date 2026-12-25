@@ -6,6 +6,6 @@ author_sort: London, Jack
 categories: short-stories classics
 isbn: 978-1479418855
 released: 1908
-stars: 4
+stars: 3.5
 status: Finished
 ---
