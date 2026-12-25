@@ -6,6 +6,6 @@ author_sort: El-Mohtar, Amal
 categories: science-fiction romance
 isbn: 978-1534430990
 released: 2019
-stars: 4
+stars: 3
 status: Finished
 ---
