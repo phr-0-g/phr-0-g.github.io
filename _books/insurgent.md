@@ -6,8 +6,8 @@ author_sort: Roth, Veronica
 isbn: 9780062024046
 categories: young-adult dystopian-fiction
 released: 2012
-stars: 2
+stars: 1
 series: Divergent
-series_order: 1.5
+series_order: 2
 status: Finished
 ---
