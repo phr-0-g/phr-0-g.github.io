@@ -11,6 +11,6 @@ series: Beartown
 series_order: 1
 status: Finished
 ---
-This is about hockey the way *Jaws* is about swimming.
+*Beartown* is about hockey the way *Jaws* is about swimming.
 
 Content warning: at its core are a sexual assault and how a small community closes ranks. 
