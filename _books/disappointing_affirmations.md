@@ -13,4 +13,4 @@ status: Finished
 >
 > You really do suck at everything.
 
-— *Disappointing Affirmations*
+— Dave Tarnowski [@disappointingaffirmations](https://www.instagram.com/disappointingaffirmations/)
