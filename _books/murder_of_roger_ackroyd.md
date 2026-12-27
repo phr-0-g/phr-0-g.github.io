@@ -9,4 +9,4 @@ categories: mystery crime classics
 stars: 5
 status: Finished
 ---
-My trust issues be skyrocketing.
+Trust issues skyrocketing.
