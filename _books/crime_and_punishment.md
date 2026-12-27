@@ -9,4 +9,8 @@ released: 1867
 stars: 4
 status: Finished
 ---
-What if the real punishment was the anxiety we made along the way?
+Broke student commits murder to prove he's built different. Turns out he's built exactly like the rest of us.
+
+OR
+
+What if the real punishment was the guilt that racked us along the way?
