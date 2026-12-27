@@ -9,4 +9,4 @@ categories: mystery crime classics
 stars: 5
 status: Finished
 ---
-Trust issues is me rn.
+My trust issues skyrocketed after this one.
