@@ -9,8 +9,8 @@ released: 2014
 stars: 
 status: Paused
 ---
-Will: "I wanna be free Bill!"
+> **Will:** "I wanna be free, Bill!"
+>
+> **Bill:** "There's no such thing as free Will!"
 
-Bill: "There's no such thing as free Will!"
-
-- [*Happy Feet 2*](https://youtu.be/01Runa3neb0?si=9lBL_GtjUPD2ib6r).
+— [*Happy Feet 2*](https://youtu.be/01Runa3neb0?si=9lBL_GtjUPD2ib6r)
