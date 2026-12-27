@@ -9,4 +9,4 @@ released: 1886
 stars: 4
 status: Finished
 ---
-Proper Victorian gentleman begins outsourcing his sins to a nebulously-deformed alter ego. It's foolproof.
+Proper Victorian gentleman outsources his sins to a nebulously-deformed alter ego. What could go wrong.
