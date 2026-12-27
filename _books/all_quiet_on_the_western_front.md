@@ -9,7 +9,7 @@ released: 1929
 stars: 3.5
 status: Finished
 ---
-> Hawkeye: “War isn’t Hell. War is war, and Hell is Hell. And of the two, war is a lot worse.”
+> Hawkeye: “War isn’t Hell... Of the two, war is a lot worse.”
 >
 > Father Mulcahy: "How do you figure, Hawkeye?"
 >
