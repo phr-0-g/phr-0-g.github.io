@@ -9,4 +9,3 @@ released: 1925
 stars: 3.5
 status: Finished
 ---
-Have you tried telling her how you feel?
