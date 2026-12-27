@@ -13,4 +13,4 @@ status: Finished
 >
 > You really do suck at everything.
 
-— *Disappointing affirmations*
+— *Disappointing Affirmations*
