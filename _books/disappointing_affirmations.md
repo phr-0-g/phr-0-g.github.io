@@ -12,5 +12,3 @@ status: Finished
 > It's not imposter syndrome.
 >
 > You really do suck at everything.
-
-— *Disappointing Affirmations*
