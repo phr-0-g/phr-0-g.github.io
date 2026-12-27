@@ -4,8 +4,9 @@ title: Romeo and Juliet
 author: William Shakespeare
 author_sort: Shakespeare, William
 categories: drama classics tragedy
-released: 1590s
+released: 1597
 isbn: 9781451621709
 stars: 2.5
 status: Finished
 ---
+One friar gets quarantined and it's everybody's funeral.
