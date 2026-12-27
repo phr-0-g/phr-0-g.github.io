@@ -9,3 +9,4 @@ isbn: 978-0-307-40099-4
 stars: 3.5
 status: Finished
 ---
+For anyone who watched *The Promised Neverland* and thought, "this ending is way too happy."
