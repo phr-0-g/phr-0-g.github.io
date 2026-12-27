@@ -10,3 +10,5 @@ stars: 4
 status: Finished
 ---
 Broke student commits murder to prove he's built different. Turns out he's built exactly like the rest of us.
+
+Hear me out, maybe the real punishment is the guilt that racked us along the way <3.
