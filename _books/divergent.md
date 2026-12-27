@@ -11,3 +11,4 @@ series_order: 1
 stars: 2
 status: Finished
 ---
+When the aptitude test says you're special, but you're really just a normal person with more than one defining personality trait.
