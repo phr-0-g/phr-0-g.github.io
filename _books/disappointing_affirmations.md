@@ -9,4 +9,7 @@ released: 2024
 stars: 5
 status: Finished
 ---
-
+> It's not imposter syndrome.
+>
+> You really do suck at everything.
+— *Disappointing Affirmations*
