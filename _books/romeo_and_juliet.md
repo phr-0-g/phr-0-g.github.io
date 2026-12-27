@@ -9,4 +9,4 @@ isbn: 9781451621709
 stars: 2.5
 status: Finished
 ---
-One friar gets quarantined and it's everybody's funeral.
+Friar John gets quarantined and it's everybody's funeral.
