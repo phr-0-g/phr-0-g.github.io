@@ -9,3 +9,4 @@ isbn: 978-0804172448
 stars: 3
 status: Finished
 ---
+The world ends but somehow there's still the theatre troupe. Theatre kids really do be surviving anything.
